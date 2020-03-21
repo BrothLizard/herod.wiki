@@ -1,4 +1,5 @@
-`<blazon my-attr='foo'>
+```
+<blazon my-attr='foo'>
 	<ecu forme='ancien'>
 		<champ>
 			<partition division='parti'>
@@ -7,4 +8,5 @@
 			</partition>
 		</champ>
 	</ecu>
-</blazon>`
+</blazon>
+```
