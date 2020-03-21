@@ -1,4 +1,4 @@
-```
+```xml
 <blazon my-attr='foo'>
 	<ecu forme='ancien'>
 		<champ>
