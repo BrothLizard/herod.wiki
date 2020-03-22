@@ -6,7 +6,7 @@ Exemples de Blazons
 Applications semblables
 =======================
 
-[DrawShield][2]
+* [DrawShield][2]
 
 Règles
 ======
